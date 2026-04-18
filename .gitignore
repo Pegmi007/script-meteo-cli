@@ -1,0 +1,23 @@
+# ── Environnement & secrets ───────────────────
+.env
+*.env
+!.env.example
+
+# ── Python ────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Outils ────────────────────────────────────
+.venv/
+venv/
+.pytest_cache/
+
+# ── Données Météo & Cache ─────────────────────
+.cache_meteo.json
+historique.json
