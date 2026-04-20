@@ -26,7 +26,7 @@ API_BASE_URL     = "https://api.openweathermap.org/data/2.5/weather"
 API_FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast"
 API_KEY_ENV      = "OPENWEATHER_API_KEY"
 DEFAULT_UNITS   = "metric"
-DEFAULT_LANG    = "fr"
+DEFAULT_LANG    = "en"
 CACHE_FILE      = Path(".cache_meteo.json")
 HISTORY_FILE    = Path("historique.json")
 CACHE_TTL_SEC   = 600   # 10 minutes
@@ -462,12 +462,12 @@ def parse_args() -> argparse.Namespace:
         )
     )
     parser.add_argument(
-        "villes", nargs="*",
-        help="Nom(s) de ville(s) — plusieurs villes possibles"
+        "villes", nargs="*", default=["Newark"],
+        help="Nom(s) de ville(s) — plusieurs villes possibles (défaut: Newark)"
     )
     parser.add_argument(
         "--lang", default=DEFAULT_LANG,
-        help="Langue des descriptions (fr, en, es…) — défaut : fr"
+        help="Langue des descriptions (fr, en, es…) — défaut : en"
     )
     parser.add_argument(
         "--demo", action="store_true",
